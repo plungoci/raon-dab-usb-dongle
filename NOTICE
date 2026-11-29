@@ -1,0 +1,18 @@
+raon-dab-usb-dongle
+Copyright (C) 2026 raon-dab-usb-dongle contributors
+
+dab_raon.py contains a Python port of the register initialisation, tuning tables and
+data-read sequences from omri-usb (raontunerinput.cpp / raontunerinput.h /
+global_definitions.h):
+
+    Copyright (C) 2018 IRT GmbH, author Fabian Sattler
+    https://github.com/hradio/omri-usb
+    Licensed under the GNU Lesser General Public License, version 2.1 or later.
+
+This project is therefore distributed under the same license, LGPL-2.1-or-later
+(see LICENSE).
+
+The photos in docs/images were taken by the project contributors and are
+shared under the same license.
+This project is not affiliated with IRT, RAONTECH, XTRONS or the authors of the
+"DAB+ Radio USB" Android app. No third-party binaries or app code are included.

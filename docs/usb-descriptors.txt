@@ -1,0 +1,150 @@
+    =========================== USB Port6 ===========================
+
+Connection Status        : 0x01 (Device is connected)
+Port Chain               : 2-6
+Properties               : 0x01
+ IsUserConnectable       : yes
+ PortIsDebugCapable      : no
+ PortHasMultiCompanions  : no
+ PortConnectorIsTypeC    : no
+ConnectionIndex          : 0x06 (Port 6)
+CompanionIndex           : 0
+ CompanionHubSymLnk      : USB#ROOT_HUB30#5&b0b22c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}
+ CompanionPortNumber     : 0x02 (Port 2)
+ -> CompanionPortChain   : 2-2
+
+      ========================== Summary =========================
+Vendor ID                : 0x16C0 (Van Ooijen Technische Informatica)
+Product ID               : 0x05DC
+Manufacturer String      : "wshtyr@126.com"
+Product String           : "DAB USB Dongle"
+USB Version              : 1.1 (12 Mbit/s FullSpeed)
+Port maximum Speed       : High-Speed (Companion Port 2-2 is doing the SuperSpeed)
+Device maximum Speed     : Full-Speed
+Device Connection Speed  : Full-Speed
+Self powered             : no
+Demanded Current         : 100 mA
+Device Manager Problem   : 28 (CM_PROB_FAILED_INSTALL)
+Used Endpoints           : 1
+
+      ======================== USB Device ========================
+
+DriverKeyName            : ERROR_FILE_NOT_FOUND
+
+        +++++++++++++++++ Device Information ++++++++++++++++++
+Device Description       : DAB USB Dongle
+BusReported Device Desc  : DAB USB Dongle
+Device Path              : ---
+Kernel Name (PDO)        : \Device\USBPDO-8
+Device ID                : USB\VID_16C0&PID_05DC\6&34CED5B7&0&6
+Hardware IDs             : USB\VID_16C0&PID_05DC&REV_0100 USB\VID_16C0&PID_05DC
+Driver KeyName           : -
+Legacy BusType           : PNPBus
+Class                    : -
+Class GUID               : -
+Service                  : -
+Enumerator               : USB
+Location Info            : Port_#0006.Hub_#0001
+Address                  : 6
+Location IDs             : PCIROOT(0)#PCI(0103)#PCI(0000)#USBROOT(0)#USB(6), ACPI(_SB_)#ACPI(PCI0)#ACPI(GPP2)#ACPI(PTXH)#ACPI(RHUB)#ACPI(HS01)
+Container ID             : {623fd7f0-ebd4-11f1-9b28-5cf3709e007a}
+Manufacturer Info        : -
+Capabilities             : 0x04 (Removable)
+Status                   : 0x01806400 (DN_HAS_PROBLEM, DN_DISABLEABLE, DN_REMOVABLE, DN_NT_ENUMERATOR, DN_NT_DRIVER)
+Problem Code             : 28 (CM_PROB_FAILED_INSTALL)
+First Install Date       : 2026-11-29 17:45:36
+Last Arrival Date        : 2026-11-29 18:06:00
+EnhancedPowerMgmtEnabled : 0
+Power State              : D3 (supported: D0, D3, wake from D0)
+
+        ---------------- Connection Information ---------------
+Connection Index         : 0x06 (Port 6)
+Connection Status        : 0x01 (DeviceConnected)
+Current Config Value     : 0x00 (Configuration 0)
+Device Address           : 0x0A (10)
+Is Hub                   : 0x00 (no)
+Device Bus Speed         : 0x01 (Full-Speed)
+Number of open Pipes     : 0x00 (0 pipes to data endpoints)
+
+        --------------- Connection Information V2 -------------
+Connection Index         : 0x06 (6)
+Length                   : 0x10 (16 bytes)
+SupportedUsbProtocols    : 0x03
+ Usb110                  : 1 (yes, port supports USB 1.1)
+ Usb200                  : 1 (yes, port supports USB 2.0)
+ Usb300                  : 0 (no, port not supports USB 3.0) -> but Companion Port 2-2 does
+ ReservedMBZ             : 0x00
+Flags                    : 0x00
+ DevIsOpAtSsOrHigher     : 0 (Device is not operating at SuperSpeed or higher)
+ DevIsSsCapOrHigher      : 0 (Device is not SuperSpeed capable or higher)
+ DevIsOpAtSsPlusOrHigher : 0 (Device is not operating at SuperSpeedPlus or higher)
+ DevIsSsPlusCapOrHigher  : 0 (Device is not SuperSpeedPlus capable or higher)
+ ReservedMBZ             : 0x00
+
+    ---------------------- Device Descriptor ----------------------
+bLength                  : 0x12 (18 bytes)
+bDescriptorType          : 0x01 (Device Descriptor)
+bcdUSB                   : 0x110 (USB Version 1.1)
+bDeviceClass             : 0xFF (Vendor Specific)
+bDeviceSubClass          : 0x00
+bDeviceProtocol          : 0x00
+bMaxPacketSize0          : 0x40 (64 bytes)
+idVendor                 : 0x16C0 (Van Ooijen Technische Informatica)
+idProduct                : 0x05DC
+bcdDevice                : 0x0100
+iManufacturer            : 0x01 (String Descriptor 1)
+iProduct                 : 0x02 (String Descriptor 2)
+iSerialNumber            : 0x03 (String Descriptor 3)
+bNumConfigurations       : 0x01 (1 Configuration)
+
+    ------------------ Configuration Descriptor -------------------
+bLength                  : 0x09 (9 bytes)
+bDescriptorType          : 0x02 (Configuration Descriptor)
+wTotalLength             : 0x0027 (39 bytes)
+bNumInterfaces           : 0x01 (1 Interface)
+bConfigurationValue      : 0x01 (Configuration 1)
+iConfiguration           : 0x00 (No String Descriptor)
+bmAttributes             : 0x80
+ D7: Reserved, set 1     : 0x01
+ D6: Self Powered        : 0x00 (no)
+ D5: Remote Wakeup       : 0x00 (no)
+ D4..0: Reserved, set 0  : 0x00
+MaxPower                 : 0x32 (100 mA)
+
+        ---------------- Interface Descriptor -----------------
+bLength                  : 0x09 (9 bytes)
+bDescriptorType          : 0x04 (Interface Descriptor)
+bInterfaceNumber         : 0x00 (Interface 0)
+bAlternateSetting        : 0x00
+bNumEndpoints            : 0x03 (3 Endpoints)
+bInterfaceClass          : 0xFF (Vendor Specific)
+bInterfaceSubClass       : 0xFF
+bInterfaceProtocol       : 0xFF
+iInterface               : 0x00 (No String Descriptor)
+
+        ----------------- Endpoint Descriptor -----------------
+bLength                  : 0x07 (7 bytes)
+bDescriptorType          : 0x05 (Endpoint Descriptor)
+bEndpointAddress         : 0x81 (Direction=IN EndpointID=1)
+bmAttributes             : 0x02 (TransferType=Bulk)
+wMaxPacketSize           : 0x0008 (8 bytes)
+bInterval                : 0x00 (ignored)
+
+        ----------------- Endpoint Descriptor -----------------
+bLength                  : 0x07 (7 bytes)
+bDescriptorType          : 0x05 (Endpoint Descriptor)
+bEndpointAddress         : 0x02 (Direction=OUT EndpointID=2)
+bmAttributes             : 0x02 (TransferType=Bulk)
+wMaxPacketSize           : 0x0040 (64 bytes)
+bInterval                : 0x00 (ignored)
+
+        ----------------- Endpoint Descriptor -----------------
+bLength                  : 0x07 (7 bytes)
+bDescriptorType          : 0x05 (Endpoint Descriptor)
+bEndpointAddress         : 0x82 (Direction=IN EndpointID=2)
+bmAttributes             : 0x02 (TransferType=Bulk)
+wMaxPacketSize           : 0x0040 (64 bytes)
+bInterval                : 0x00 (ignored)
+
+      -------------------- String Descriptors -------------------
+String descriptors are not available  (because the device has problem code CM_PROB_FAILED_INSTALL)
